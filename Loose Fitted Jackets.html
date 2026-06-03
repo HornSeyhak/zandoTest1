@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zando</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <script src="jquery.js"></script>
+    
+</head>
+<body>
+
+      <div class="container">
+
+        <!-- header website and menu -->
+         <div class="header_menu">
+        <div class="menu">
+            <ul>
+                <li><a href="#">woman</a></li>
+                <li><a href="#">man</a></li>
+                <li><a href="#">boys</a></li>
+                <li><a href="#">girls</a></li>
+               
+            </ul>
+
+        </div>
+
+        <!-- logo zando -->
+
+        <div class="logo">
+            <a href="index.html"><img src="logo/zando-logo-small.png"></a>
+
+        </div>
+
+        <!-- research -->
+
+        <div class="border_research">
+            <input type="text" placeholder="Search">
+
+        </div>
+
+        <!-- img icon -->
+
+        <div class="icon">
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-bell"></i></a></li>
+                 <li><a href="#"><i class="fa-regular fa-heart"></i></i></a></li>
+                  <li><a href="#"><i class="fa-solid fa-bag-shopping"></i></a></li>
+            </ul>
+            
+
+        </div>
+
+        <!-- button sigin or register -->
+
+        <div class="btn">
+            <button>login</button>
+             <button>register</button>
+
+
+        </div>
+        </div>
+        
+        <!-- item for zando -->
+
+         <div class="item_all">
+            <div class="filter">
+                <p>ZANDO(371 items)</p>
+                <p class="filter_option"><button><i class="fa-brands fa-chromecast"></i>Filter</button></p>
+
+            </div>
+
+                <!-- productlist_buttom -->
+
+            <div class="productlist_buttom">
+
+                <div class="productlist">
+                <ul>
+                    <a href="#">
+                        <li><button>Women(186)</button></li>
+                    </a>
+
+                     <a href="#">
+                        <li><button>Girls(43)</button></li>
+                    </a>
+
+                     <a href="#">
+                        <li><button>Men(123)</button></li>
+                    </a>
+
+                     <a href="#">
+                        <li><button>Boys(28)</button></li>
+                    </a>
+                </ul>
+                </div>
+
+
+            </div>
+                <!-- product recomment -->
+            <div class="product_recomment">
+                <div class="select_product">
+                       <!-- menu -->
+     <div class="dropdown">
+  <button onclick="toggleDropdown()"><i class="fa-solid fa-caret-down"></i> Sort by: <span id="current">Product Recommend</span></button>
+  <div id="dropdown-menu" class="dropdown-content">
+    <div onclick="selectOption('Product Recommend')">Product Recommend</div>
+    <div onclick="selectOption('New items')">New items</div>
+    <div onclick="selectOption('Price (High First)')">Price (High First)</div>
+    <div onclick="selectOption('Price (Low First)')">Price (Low First)</div>
+    <div onclick="selectOption('Discount (High First)')">Discount (High First)</div>
+    <div onclick="selectOption('Discount (Low First)')">Discount (Low First)</div>
+  </div>
+</div>
+
+                </div>
+
+
+
+
+            </div>
+
+
+         </div>
+
+         <div class="box-all">
+            <div class="box_add_image_block">
+                <!-- add image -->
+                <div class="image1" onclick="selectboxs()">
+                    
+                    <img src="Loose Fitted Jackets/ZD__2885.jpg"  id="shirts1"  onclick="Loose_Fitted_Jackets1()">
+                </div>
+
+                  <div class="image1">
+                     <img src="Loose Fitted Jackets/ZD__2874.jpg"  id="shirts2" onclick="Loose_Fitted_Jackets2()">
+
+                  </div>
+                  
+
+                    <div class="image1">
+                        <img src="Loose Fitted Jackets/ZD__2871.jpg"   id="shirts3" onclick="Loose_Fitted_Jackets3()">
+                    </div>
+                    
+                    <div class="image1">
+                        <img src="Loose Fitted Jackets/ZD__2888.jpg"   id="shirts4" onclick="Loose_Fitted_Jackets4()">
+                    </div>
+
+                      <div class="image1">
+                        <img src="Loose Fitted Jackets/ZD__2870.jpg"   id="shirts5" onclick="Loose_Fitted_Jackets5()">
+                    </div>
+
+                    <!-- <div class="image1"></div> -->
+            </div>
+
+                <!-- box_main_photo -->
+             <div class="box_add_image_block_main">
+                  <button class="arrow_left" onclick="prevImages()">❮</button>
+                  <div class="slider_wrapper">
+                  <div class="slider" id="sliders">
+                    
+      <div class="slide"><img src="Loose Fitted Jackets/ZD__2885.jpg" id="results"></div>
+      <div class="slide" ><img src="Loose Fitted Jackets/ZD__2874.jpg" alt="Products 2"></div>
+      <div class="slide"><img src="Loose Fitted Jackets/ZD__2871.jpg" alt="Products 3"></div>
+      <div class="slide"><img src="Loose Fitted Jackets/ZD__2888.jpg" alt="Products 4"></div>
+       <div class="slide"><img src="Loose Fitted Jackets/ZD__2870.jpg" alt="Products 5"></div>
+      
+    </div>
+    </div>
+     <button class="arrow_right" onclick="nextImages()">❯</button>
+                  <!-- code image -->
+
+                  <!-- <button class="arrow_right" onclick="nextImages()">❯</button> -->
+
+            </div>
+            
+
+                <!-- box for money -->
+
+                <div class="money">
+
+                    <!-- <span class="old-price">US $21.59</span> <span style="color: green;">-35%</span> -->
+    <h2 class="price">US $35.95<button class="show_media"><i class="fa-regular fa-envelope"></i></button> </h2>
+    
+     <p>Loose Fitted JacketsLoose_Fitted_Jackets<p>
+
+
+
+
+
+                </div>
+
+              
+                 <!-- add image -->
+
+                 <div class="add_image">
+                    <p>2 Colors available</p>
+                    <div class="option_image">
+
+                            <img src="Loose Fitted Jackets/ZD__2885.jpg">
+
+                                 <p class="title">Gray</p>
+                                 
+                    </div>
+               
+
+                 </div>
+
+                 
+
+                    <!-- size for people -->
+                 <div class="size_main">
+                    <h4>Size</h4>
+       <div class="sizes">
+      <button onclick="selectSizes(this)">S</button>
+      <button onclick="selectSizes(this)">M</button>
+      <button onclick="selectSizes(this)">L</button>
+      <button onclick="selectSizes(this)">XL</button>
+     </div>
+                    
+                 </div>
+
+                 <!-- Quality for zando -->
+
+                 <div class="Quantity">
+
+                    <h4>Quantity</h4>
+    <div class="quantity">
+      <button onclick="updateQuantity(-1)">−</button>
+      <span id="quantity">1</span>
+      <button onclick="updateQuantity(1)">+</button>
+    </div>
+
+    <button class="add-to-bag">Add to bag</button>
+    <button class="heart"><i class="fa-regular fa-heart"></i></button>
+
+
+                 </div>
+
+         </div>
+
+         
+        
+        
+        
+            <!-- for container -->
+        </div>
+    
+</body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<script src="Teneleven.js"></script>
+<script src="seyhak.js"></script>
+
+
+<script>
+    $(document).ready(function(){
+        var slide=$('.slide');
+        var index=0;
+        slide.eq(index).show();
+        $('.arrow_right').click(function(){
+            slide.eq(index).hide();
+            index++;
+            if(index>=slide.length){
+                index=0;
+
+            }
+            slide.eq(index).show();
+
+        })
+    })
+</script>
+</html>
